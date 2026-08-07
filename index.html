@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Punya Ramaswamy</title>
-<meta name="description" content="Punya Ramaswamy. I build AI agents that know when to ask a human.">
+<meta name="description" content="Punya Ramaswamy. I build AI products that read the person, not just the data.">
 <style>
   :root{
     --ink:#16181d; --muted:#6b7280; --line:#e7e7e4; --bg:#f6f6f3; --card:#ffffff;
@@ -45,6 +45,7 @@
   .card h3{font-size:20px; margin:0 0 4px; letter-spacing:-.01em}
   .flag{font-size:11px; font-weight:700; letter-spacing:.05em; text-transform:uppercase;
     color:var(--green); margin:0 0 10px}
+  .flag.muted{color:var(--muted)}
   .card p{font-size:15px; color:#40434a; margin:0 0 18px; line-height:1.62}
   .links{display:flex; flex-wrap:wrap; gap:10px}
   .links a{font-size:14px; font-weight:600; text-decoration:none; color:var(--blue);
@@ -83,7 +84,7 @@
 <body>
   <div class="wrap">
     <h1>Punya Ramaswamy</h1>
-    <p class="tagline">I build AI agents that know <b>when to ask a human</b>.</p>
+    <p class="tagline">I build AI products that read the <b>person, not just the data</b>.</p>
 
     <p class="lede">Right now I'm enjoying the work of turning a messy real problem into an agent that makes good decisions and knows its own limits.</p>
 
@@ -94,7 +95,17 @@
     <p class="section-label">Selected work</p>
 
     <div class="card">
+      <h3>Loomavi</h3>
+      <p class="flag">Shipped product</p>
+      <p>A journal that writes back, for the ones who always wonder why. You type what is on your mind, Loomavi reads the pattern underneath it, and you get a personal insight in about 30 seconds. Live and in use, free to try.</p>
+      <div class="links">
+        <a class="primary" href="https://www.loomavi.com" target="_blank" rel="noopener">Try it</a>
+      </div>
+    </div>
+
+    <div class="card">
       <h3>FraudLens</h3>
+      <p class="flag muted">Design case study</p>
       <div class="preview">
         <div class="preview-bar">
           <span class="dot"></span><span class="dot"></span><span class="dot"></span>
@@ -116,6 +127,7 @@
 
     <div class="card">
       <h3>Instacart Substitution Agent</h3>
+      <p class="flag muted">Design case study</p>
       <p>A design case study for an AI agent that decides what to do when a grocery item is out of stock and the customer cannot be reached. Instead of a blind refund or a random swap, it reads the customer's intent and picks one of four actions: substitute a close match, source the exact item from a nearby store, hold for confirmation, or refund. It backs off when it is not sure.</p>
       <div class="links">
         <a class="primary" href="/instacart-substitution-agent/">Live demo</a>
