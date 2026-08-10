@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loomavi, a product note, Punya Ramaswamy</title>
+<meta name="description" content="Loomavi: why it writes you a letter instead of talking back. A short product note by Punya Ramaswamy on the one decision at the center of a shipped AI product.">
+<style>
+  :root{
+    --ink:#16181d; --muted:#6b7280; --line:#e7e5de; --bg:#f3f1ea; --card:#ffffff;
+    --blue:#1d63c9; --blue-bg:#e8f0fc; --green:#1f9d63; --navy:#0e1e33;
+    --soft:#4a4d54;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; color:var(--ink);
+    background:
+      radial-gradient(900px 500px at 84% -10%, #eaf5ee 0%, rgba(234,245,238,0) 60%),
+      radial-gradient(700px 420px at -6% 4%, #efeadd 0%, rgba(239,234,221,0) 55%),
+      var(--bg);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.68; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:680px; margin:0 auto; padding:36px 24px 110px}
+
+  .back{display:inline-flex; align-items:center; gap:7px; font-size:14px; font-weight:600;
+    text-decoration:none; color:var(--muted); margin-bottom:40px}
+  .back:hover{color:var(--ink)}
+
+  .eyebrow{font-size:12.5px; font-weight:700; letter-spacing:.09em; text-transform:uppercase;
+    color:var(--green); margin:0 0 12px}
+  h1{font-size:38px; line-height:1.12; margin:0 0 16px; letter-spacing:-.02em; font-weight:700}
+  .standfirst{font-size:18px; color:var(--soft); margin:0 0 18px; line-height:1.55}
+  .note{font-size:14.5px; color:var(--muted); border-left:3px solid var(--line);
+    padding:2px 0 2px 16px; margin:22px 0 0; line-height:1.6}
+  .note a{color:var(--green); text-decoration:none; font-weight:600} .note a:hover{text-decoration:underline}
+
+  h2{font-size:22px; letter-spacing:-.01em; margin:44px 0 6px; font-weight:700}
+  p{font-size:16.5px; color:#26282d; margin:14px 0}
+  b,strong{font-weight:700; color:var(--ink)}
+  em{color:var(--soft)}
+
+  .pull{font-size:21px; line-height:1.45; font-weight:600; color:var(--ink);
+    border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+    padding:22px 0; margin:32px 0}
+  .pull .hl{color:var(--green)}
+
+  .cta{display:inline-flex; align-items:center; gap:8px; margin-top:34px; font-size:15px;
+    font-weight:600; text-decoration:none; color:#fff; background:var(--green);
+    padding:11px 20px; border-radius:10px; transition:filter .15s ease}
+  .cta:hover{filter:brightness(.96)}
+
+  .foot{margin-top:48px; padding-top:22px; border-top:1px solid var(--line);
+    font-size:13.5px; color:var(--muted); line-height:1.6}
+
+  hr{border:none; border-top:1px solid var(--line); margin:40px 0}
+
+  @media (max-width:600px){ h1{font-size:30px} }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="/">&larr; Punya Ramaswamy</a>
+
+    <p class="eyebrow">Product note &middot; shipped</p>
+    <h1>Loomavi: why it writes you a letter instead of talking back</h1>
+    <p class="standfirst">A short note on the one decision at the center of a product I built and shipped alone.</p>
+
+    <p class="note">Loomavi is live and free to try at <a href="https://www.loomavi.com" target="_blank" rel="noopener">loomavi.com</a>. This is not a spec or a teardown. It is one honest look at the single choice that shaped the whole thing.</p>
+
+    <p>Loomavi started as a tool for me. I would feel envy, or anger, or get upset over something that looked small to everyone else, and I could not tell you why, or how any of it connected. I wanted something that could look at what I was feeling and explain the pattern underneath it. It turned out a lot of people want that too, mostly women who think a lot and feel deeply and want to feel seen, and parents trying to understand a child's behavior.</p>
+
+    <h2>The core decision: a letter, not a chatbot</h2>
+    <p>Every generic AI can hold a back-and-forth. That was exactly what I did not want. A conversation keeps you in the loop, one more question, one more reply, and you leave with more open tabs than you came in with. I wanted the opposite. You ask why, Loomavi reads the pattern beneath it, and you get one answer written to you personally, with depth and simplicity, so you can say "wow" and put the phone down. Closure, not engagement. There is enough bombardment around us already. I did not want to add to it.</p>
+
+    <p class="pull">I bet that <span class="hl">one insight that actually lands</span> is worth more than an hour of chat that does not.</p>
+
+    <p>That choice cost me the thing most products chase. No endless sessions, no "keep them talking" loop, none of the usage metrics a product is supposed to want. I made the trade on purpose.</p>
+
+    <h2>The same restraint in the data</h2>
+    <p>Loomavi is anonymized by design. I do not connect a question to a person in our database, and I do not keep history beyond 60 days. That was a deliberate trade: data I could have collected, given up for trust. If the product is about feeling safe enough to be honest, then keeping everything forever contradicts the whole point.</p>
+
+    <h2>The hardest part was tone</h2>
+    <p>Too generic and it reads like a horoscope. Too specific and it feels wrong. And it could not feel like AI. There is no clean rule for that line, so I tuned it by hand, again and again, reading the outputs, asking how each one felt to me, and keeping only what felt aligned and human. I widened the sources it draws from so an insight would land for anyone, not just one kind of person.</p>
+
+    <hr>
+    <p class="pull" style="border-top:none; padding-top:0; margin-top:0">The product is restraint. <span class="hl">One honest answer, held privately, that sounds like a person wrote it.</span></p>
+
+    <a class="cta" href="https://www.loomavi.com" target="_blank" rel="noopener">Try Loomavi &rarr;</a>
+
+    <p class="foot"><em>Loomavi is a live product, so this note stays at the level of judgment on purpose. It leaves out the prompts, the model, and the internals that make it work.</em></p>
+  </div>
+</body>
+</html>
